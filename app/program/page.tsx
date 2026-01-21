@@ -56,7 +56,7 @@ function Page() {
         transition={{ duration: 0.6 }}
       >
         <motion.h1 
-          className='text-center text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-5xl 2xl:text-6xl font-neutiva font-regular '
+          className='text-center text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-5xl 2xl:text-6xl font-neutiva font-regular mt-8'
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
