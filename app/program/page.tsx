@@ -89,6 +89,7 @@ function Page() {
                   sizes="100vw"
                   className="w-full sm:w-auto h-auto max-h-[400px] md:max-h-[450px] lg:max-h-[500px] xl:max-h-[750px] 2xl:max-h-[850px] object-contain"
                 />
+                {/* hight */}
             </motion.div>
             <motion.div 
               className='col-span-1 lg:col-span-2 px-0 py-10'
