@@ -48,7 +48,7 @@ function Page() {
   return (
     <div>
       <Navbar />
-      <div className=' container-global'>
+      <div className='container-global pt-20 sm:pt-24'>
       <motion.div 
         className="relative w-full min-h-[500px] sm:min-h-[600px] md:min-h-[500px] lg:min-h-[600px] xl:min-h-[700px] 2xl:min-h-[800px] bg-primary-gradient rounded-lg my-0 sm:my-0 md:my-0 lg:mb-4 xl:mb-4 2xl:my-0 flex flex-col justify-center"
         initial={{ opacity: 0 }}
@@ -168,6 +168,7 @@ function Page() {
         </motion.div>
         </motion.div>
         <motion.div
+          className="mb-12 md:mb-16 lg:mb-20 xl:mb-24 2xl:mb-32"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -176,6 +177,7 @@ function Page() {
           <Section2 />
         </motion.div>
         <motion.div
+          className="mb-12 md:mb-16 lg:mb-20 xl:mb-24 2xl:mb-32"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -184,6 +186,7 @@ function Page() {
           <Comparison />
         </motion.div>
         <motion.div
+          className="mb-12 md:mb-16 lg:mb-20 xl:mb-24 2xl:mb-32"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -192,6 +195,7 @@ function Page() {
           <Section5 />
         </motion.div>
         <motion.div
+          className="mb-12 md:mb-16 lg:mb-20 xl:mb-24 2xl:mb-32"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -200,6 +204,7 @@ function Page() {
           <MACoparison />
         </motion.div>
         <motion.div
+          className="mb-12 md:mb-16 lg:mb-20 xl:mb-24 2xl:mb-32"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -208,6 +213,7 @@ function Page() {
           <Why />
         </motion.div>
         <motion.div
+          className="mb-12 md:mb-16 lg:mb-20 xl:mb-24 2xl:mb-32"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}

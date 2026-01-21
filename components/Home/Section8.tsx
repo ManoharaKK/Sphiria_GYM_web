@@ -55,7 +55,7 @@ function Section8() {
           </h1>
 
           <div className="grid grid-cols-2 gap-4 mt-6 flex-1 min-h-[200px] sm:min-h-[250px] md:min-h-[300px]">
-            <div className="relative w-full h-full rounded-lg overflow-hidden min-h-[200px] sm:min-h-[250px] md:min-h-[300px]">
+            <div className="relative w-full h-full rounded-3xl overflow-hidden min-h-[200px] sm:min-h-[250px] md:min-h-[300px]">
               <video
                 src="/Video/Video1.mp4"
                 className="w-full h-full object-cover"
@@ -66,7 +66,7 @@ function Section8() {
               />
             </div>
 
-            <div className="relative w-full h-full rounded-lg overflow-hidden min-h-[200px] sm:min-h-[250px] md:min-h-[300px]">
+            <div className="relative w-full h-full rounded-3xl overflow-hidden min-h-[200px] sm:min-h-[250px] md:min-h-[300px]">
             <video
                 src="/Video/Video3.mp4"
                 className="w-full h-full object-cover"

@@ -79,7 +79,7 @@ function MACoparison() {
                   Feature/ Capability
                 </th>
                 <th className="p-4 sm:p-6 text-start font-neutiva font-bold text-sm sm:text-base  text-black ">
-                  SIXNITIY Gym Mobile App
+                  Sixnity Gym Mobile App
                 </th>
                 <th className="p-4 sm:p-6 text-start font-neutiva font-bold text-sm sm:text-base text-black">
                   Other Gym Mobile App

@@ -13,13 +13,13 @@ function Footer() {
                     <div className='flex items-center gap-3'>
                         <Image
                             src="/images/Logo/Sixnity.png"
-                            alt="SIXNITIY Logo"
-                            width={120}
-                            height={40}
-                            className="h-8 w-auto object-contain"
+                            alt="Sixnity Logo"
+                            width={180}
+                            height={60}
+                            className="h-12 sm:h-14 md:h-16 lg:h-20 xl:h-24 2xl:h-28 w-auto object-contain"
                         />
                         <h1 className='title '>
-                            SIXNITIY
+                            Sixnity
                         </h1>
                     </div>
                     <p className='description mt-8 mb-4'>
@@ -38,7 +38,7 @@ function Footer() {
                                 <a href="#">Home</a>
                             </li>
                             <li>
-                                <a href="#">Program</a>
+                                <a href="#">Why Choose Us</a>
                             </li>
                         </ul>
                     </div>
@@ -71,7 +71,7 @@ function Footer() {
                 </div>
                 <div className='flex items-start lg:items-end'>
                     <p className='description text-left lg:text-center w-full'>
-                        &copy; 2026 SIXNITIY. All rights reserved.
+                        &copy; 2026 Sixnity. All rights reserved.
                     </p>
                 </div>
                 <div className='flex flex-col'>
@@ -88,8 +88,8 @@ function Footer() {
             </div>
             <div className='w-full '>
                 <Image 
-                    src="/images/Home/Footer/SIXFINITY.svg"
-                    alt="SIXNITIY"
+                    src="/images/Home/Footer/SIXNITY.svg"
+                    alt="Sixnity"
                     width={3798}
                     height={642}
                     className="w-full h-auto object-contain"

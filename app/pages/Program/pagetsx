@@ -10,7 +10,7 @@ function Page() {
     <div>
       <Navbar />
       <div className='container container-global'>
-      <div className="relative w-full lg:h-[70vh] xl:h-[90vh] 2xl:h-[90vh]  bg-primary-gradient rounded-lg my-0 sm:my-0 md:my-0 lg:mb-4 xl:mb-4 2xl:my-0 flex flex-col justify-center overflow-hidden">
+      <div className="relative  w-full lg:h-[70vh] xl:h-[90vh] 2xl:h-[90vh]  bg-primary-gradient rounded-lg my-0 sm:my-0 md:my-0 lg:mb-4 xl:mb-4 2xl:my-0 flex flex-col justify-center overflow-hidden">
         <h1 className='text-center text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-5xl 2xl:text-6xl font-neutiva font-regular '>
         Affordable Plans. <br />
         Powerful Features.

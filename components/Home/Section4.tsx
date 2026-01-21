@@ -26,7 +26,16 @@ function Section4() {
                 </p>
             </div>
             <div className='col-span-1 lg:col-span-3'>
-                <Image src="/images/Home/Section4/Laptop.png" alt="image" width={500} height={500} className='w-full h-full object-cover' />
+                <Image 
+                    src="/images/Home/Section4/Laptop.png" 
+                    alt="image" 
+                    width={1200} 
+                    height={800} 
+                    quality={100}
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 60vw"
+                    className='w-full h-full object-contain' 
+                />
             </div>
         </div>
 

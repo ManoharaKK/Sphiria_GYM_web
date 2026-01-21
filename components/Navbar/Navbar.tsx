@@ -16,7 +16,7 @@ function Navbar() {
   }
 
   return (
-    <nav className={`w-full bg-white/80 dark:bg-black/80 backdrop-blur-md sticky top-0 z-50 lg:shadow-none ${isMenuOpen ? 'shadow-[0_2px_4px_rgba(0,0,0,0.1)]' : ''}`}>
+    <nav className={`w-full bg-white/80 dark:bg-black/80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 lg:shadow-none ${isMenuOpen ? 'shadow-[0_2px_4px_rgba(0,0,0,0.1)]' : ''}`}>
       <div className="container container-global">
         <div className="flex items-center justify-between py-4">
           {/* Logo/Brand */}
@@ -24,13 +24,13 @@ function Navbar() {
             <Link href="/" className="flex items-center gap-3">
               <Image
                 src="/images/Logo/Sixnity.png"
-                alt="SIXNITIY Logo"
+                alt="Sixnity Logo"
                 width={120}
                 height={40}
                 className="h-8 w-auto object-contain"
               />
               <span className="font-neutiva text-2xl font-bold text-primary uppercase">
-                SIXNITIY
+                Sixnity
               </span>
             </Link>
           </div>
@@ -116,7 +116,7 @@ function Navbar() {
             </div>
           </div>
         )}
-    </div>
+      </div>
     </nav>
   )
 }
